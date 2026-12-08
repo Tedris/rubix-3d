@@ -11,7 +11,8 @@
     font-family: system-ui, -apple-system, sans-serif; color: #e8e8f0; }
   #app { display: flex; height: 100%; }
   #scene { position: relative; flex: 1; min-width: 0; min-height: 0; overflow: hidden; }
-  #scene canvas { position: absolute; top: 0; left: 0; display: block; }
+  #scene canvas { position: absolute; top: 0; left: 0; display: block;
+    touch-action: none; cursor: grab; }
   #panel { width: 320px; flex-shrink: 0; padding: 20px; overflow-y: auto;
     background: #1b1d2a; border-left: 1px solid #2c2f42; }
   h1 { font-size: 20px; margin-bottom: 4px; }
@@ -41,7 +42,7 @@
   <div id="scene"></div>
   <div id="panel">
     <h1>Rubik's Cube 3D</h1>
-    <div class="sub">Kociemba two-phase solver · drag to orbit</div>
+    <div class="sub">Kociemba two-phase solver · drag the cube to turn a face, drag the background to orbit</div>
     <div id="status">Loading solver…</div>
     <div id="solution"></div>
     <div class="row">
@@ -59,7 +60,7 @@
       <button data-m="12">L</button><button data-m="14">L′</button>
       <button data-m="15">B</button><button data-m="17">B′</button>
     </div>
-    <div class="hint">Scramble, then Solve. Or turn faces manually.</div>
+    <div class="hint">Scramble, then Solve. Or turn faces manually: drag on the cube, use the buttons, or press U&nbsp;R&nbsp;F&nbsp;D&nbsp;L&nbsp;B (Shift for ′).</div>
   </div>
 </div>
 <script src="vendor/three.min.js"></script>
